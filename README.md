@@ -23,8 +23,7 @@ The kitchen iPad page reads `pars.json` from GitHub Pages. It shows tonight's pa
 ## Things to measure and set in `config.json`
 - Prawns: clean yield of a 4 lb box (assumed 44.8 oz).
 - Corvina: average fillet weight (assumed 8 oz).
-- Oysters per box (buying assumes 60, the low end of 60–75).
-- Fried fish Mixto: 2.5 oz corvina + 3 oz prawns (owner).
+- Oysters & Chips: 10 breaded oysters (Mrs. Friday's) + one 10 oz fries cup; Classic also uses 1 crème fraîche portion.
 
 ## Test locally
 `FIXTURE=orders.json TODAY=2026-10-18T03:00 python3 pars.py`

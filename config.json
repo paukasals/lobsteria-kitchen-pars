@@ -28,7 +28,7 @@
  ],
  "recipes": [
   {
-   "item": "^CONNECTICUT (SECRET BUTTER )?LOBSTER ROLL$",
+   "item": "CONNECTICUT (SECRET BUTTER )?LOBSTER ROLL$",
    "variation": "Large",
    "use": {
     "lobster_oz": 5.5,
@@ -36,14 +36,14 @@
    }
   },
   {
-   "item": "^CONNECTICUT (SECRET BUTTER )?LOBSTER ROLL$",
+   "item": "CONNECTICUT (SECRET BUTTER )?LOBSTER ROLL$",
    "use": {
     "lobster_oz": 3.8,
     "buns": 1
    }
   },
   {
-   "item": "^MAINE LOBSTER ROLL$",
+   "item": "MAINE LOBSTER ROLL$",
    "variation": "Large",
    "use": {
     "lobster_oz": 5.5,
@@ -51,7 +51,7 @@
    }
   },
   {
-   "item": "^MAINE LOBSTER ROLL$",
+   "item": "MAINE LOBSTER ROLL$",
    "use": {
     "lobster_oz": 3.8,
     "buns": 1
@@ -90,14 +90,6 @@
    }
   },
   {
-   "item": "^SURF & TURF ROLL$",
-   "use": {
-    "lobster_oz": 2.5,
-    "short_rib": 1,
-    "buns": 1
-   }
-  },
-  {
    "item": "Short Rib Roll$",
    "use": {
     "short_rib": 1,
@@ -112,43 +104,33 @@
    }
   },
   {
-   "item": "^FRIED FISH ROLL|^FISH & CHIPS",
-   "variation": "Lobster",
-   "use": {
-    "lobster_oz": 2.5,
-    "prawns_oz": 3.5,
-    "buns": 1
-   }
-  },
-  {
-   "item": "^FRIED FISH ROLL|^FISH & CHIPS",
-   "variation": "Mixto",
-   "use": {
-    "corvina_oz": 2.5,
-    "prawns_oz": 3,
-    "buns": 1
-   }
-  },
-  {
-   "item": "^FRIED FISH ROLL|^FISH & CHIPS",
-   "variation": "Prawn",
-   "use": {
-    "prawns_oz": 5,
-    "buns": 1
-   }
-  },
-  {
-   "item": "^FRIED FISH ROLL|^FISH & CHIPS",
-   "use": {
-    "corvina_oz": 5,
-    "buns": 1
-   }
-  },
-  {
    "item": "^OCTOPUS",
    "use": {
     "octopus_legs": 1,
     "buns": 1
+   }
+  },
+  {
+   "item": "OYSTERS & CHIPS",
+   "variation": "Classic",
+   "use": {
+    "fried_oysters": 10,
+    "fries": 1,
+    "creme_fraiche": 1
+   }
+  },
+  {
+   "item": "OYSTERS & CHIPS",
+   "use": {
+    "fried_oysters": 10,
+    "fries": 1
+   }
+  },
+  {
+   "item": "KIDS GRILLED CHEESE",
+   "use": {
+    "buns": 1,
+    "fries": 1
    }
   },
   {
@@ -159,21 +141,13 @@
    }
   },
   {
-   "item": "^OYSTER & CAVIAR|^Oyster & Caviar",
-   "use": {
-    "fried_oysters": 8,
-    "buns": 1,
-    "creme_fraiche": 1
-   }
-  },
-  {
-   "item": "BURRATA & CAVIAR FRIES|Burrata & Caviar Fries",
+   "item": "BURRATA & CAVIAR FRIES|Burrata & Caviar Fries|BURRATA FRIES|Burrata Fries",
    "use": {
     "burrata": 1
    }
   },
   {
-   "item": "^CEVICHE CLASSIC DE LA TIA TATI$",
+   "item": "T[IÍ]A TATI",
    "variation": "Mixto",
    "use": {
     "corvina_oz": 3,
@@ -183,7 +157,7 @@
    }
   },
   {
-   "item": "^CEVICHE CLASSIC DE LA TIA TATI$",
+   "item": "T[IÍ]A TATI",
    "variation": "Lobster",
    "use": {
     "lobster_oz": 3,
@@ -193,7 +167,7 @@
    }
   },
   {
-   "item": "^CEVICHE CLASSIC DE LA TIA TATI$",
+   "item": "T[IÍ]A TATI",
    "variation": "Prawn",
    "use": {
     "prawns_oz": 6,
@@ -202,93 +176,11 @@
    }
   },
   {
-   "item": "^CEVICHE CLASSIC DE LA TIA TATI$",
+   "item": "T[IÍ]A TATI",
    "use": {
     "corvina_oz": 6,
     "fish_cups": 1,
     "leche": 1
-   }
-  },
-  {
-   "item": "^CEVICHE TROPICAL PASSION FRUIT$",
-   "variation": "Mixto",
-   "use": {
-    "corvina_oz": 3,
-    "prawns_oz": 3,
-    "fish_cups": 1,
-    "passion_mix": 1
-   }
-  },
-  {
-   "item": "^CEVICHE TROPICAL PASSION FRUIT$",
-   "variation": "Lobster",
-   "use": {
-    "lobster_oz": 3,
-    "prawns_oz": 3,
-    "fish_cups": 1,
-    "passion_mix": 1
-   }
-  },
-  {
-   "item": "^CEVICHE TROPICAL PASSION FRUIT$",
-   "variation": "Prawn",
-   "use": {
-    "prawns_oz": 6,
-    "fish_cups": 1,
-    "passion_mix": 1
-   }
-  },
-  {
-   "item": "^CEVICHE TROPICAL PASSION FRUIT$",
-   "use": {
-    "corvina_oz": 6,
-    "fish_cups": 1,
-    "passion_mix": 1
-   }
-  },
-  {
-   "item": "^Fried Oysters|^FRIED OYSTERS|^Crispy",
-   "variation": "^12",
-   "use": {
-    "fried_oysters": 12,
-    "creme_fraiche": 2
-   }
-  },
-  {
-   "item": "^Fried Oysters|^FRIED OYSTERS|^Crispy",
-   "variation": "^8",
-   "use": {
-    "fried_oysters": 8,
-    "creme_fraiche": 2
-   }
-  },
-  {
-   "item": "^Fried Oysters|^FRIED OYSTERS|^Crispy",
-   "variation": "^4",
-   "use": {
-    "fried_oysters": 4,
-    "creme_fraiche": 1
-   }
-  },
-  {
-   "item": "^Oysters",
-   "variation": "12",
-   "use": {
-    "oysters": 12
-   }
-  },
-  {
-   "item": "^Oysters",
-   "variation": "8",
-   "use": {
-    "oysters": 8
-   }
-  },
-  {
-   "item": "^Oysters",
-   "variation": "4",
-   "use": {
-    "oysters": 4
    }
   },
   {
@@ -429,20 +321,6 @@
    "reserve_buffer": 0.2,
    "make": true
   },
-  "oysters": {
-   "en": "Oysters (live)",
-   "es": "Ostras (vivas)",
-   "unit": "pcs",
-   "kind": "fresh",
-   "buffer": 0.1,
-   "min": 12,
-   "count": "oysters",
-   "buy_unit_en": "box (60–75)",
-   "buy_unit_es": "caja (60–75)",
-   "buy_unit_oz": 60,
-   "buy_en": "Gulf oysters, RD 40335",
-   "buy_es": "Ostras del Golfo, RD 40335"
-  },
   "fried_oysters": {
    "en": "Breaded oysters (Mrs. Friday's, frozen)",
    "es": "Ostras empanizadas (congeladas)",
@@ -475,14 +353,6 @@
    "kind": "prep",
    "buffer": 0.05,
    "min": 2
-  },
-  "passion_mix": {
-   "en": "Passion fruit mix (140 g portions)",
-   "es": "Mezcla de maracuyá (porciones de 140 g)",
-   "unit": "portions",
-   "kind": "prep",
-   "buffer": 0.05,
-   "min": 1
   },
   "creme_fraiche": {
    "en": "Crème fraîche portions",
@@ -582,14 +452,6 @@
    "buffer": 0.1,
    "min": 0
   },
-  "sauce_passion": {
-   "en": "Passion fruit salsa (2 oz cups)",
-   "es": "Salsa de maracuyá (vasitos 2 oz)",
-   "unit": "cups",
-   "kind": "prep",
-   "buffer": 0.1,
-   "min": 0
-  },
   "caviar_g": {
    "en": "Caviar add-on (g)",
    "es": "Caviar extra (g)",
@@ -601,7 +463,6 @@
  "count_fields": {
   "lobster_clean_oz": "lobster_oz",
   "prawns_thawed_oz": "prawns_oz",
-  "oysters": "oysters",
   "fish_cups": "fish_cups",
   "buns": "buns"
  },
@@ -660,12 +521,6 @@
    "modifier": "tartar",
    "use": {
     "sauce_tartar": 1
-   }
-  },
-  {
-   "modifier": "passion fruit salsa",
-   "use": {
-    "sauce_passion": 1
    }
   },
   {

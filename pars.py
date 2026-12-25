@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """LOBSTERIA automatic pars.
 
-Runs every night at 3 am Miami time (GitHub Actions). Reads Square orders for
+Runs once a day from 3 am Miami time (GitHub Actions; late starts are fine). Reads Square orders for
 both locations, works out what each service night used (recipe map in
 config.json), forecasts the coming nights with an 8-week weighted average per
 weekday, subtracts the latest staff counts and writes pars.json for the

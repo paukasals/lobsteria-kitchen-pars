@@ -4,6 +4,9 @@ on:
     - cron: "0 7 * * *"   # 3 am Miami in summer time (EDT)
     - cron: "0 8 * * *"   # 3 am Miami in winter time (EST)
   workflow_dispatch: {}
+  push:                 # recalculate when the menu map or the code changes
+    branches: [main]
+    paths: ["config.json", "pars.py", ".github/workflows/**"]
 permissions:
   contents: write
 jobs:
@@ -11,11 +14,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Only run at 3 am Miami time
+      - name: Once a day, any time from 3 am Miami (GitHub often starts late)
         id: gate
         run: |
-          H=$(TZ=America/New_York date +%H)
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$H" = "03" ]; then echo "go=1" >> $GITHUB_OUTPUT; fi
+          H=$(TZ=America/New_York date +%-H)
+          TODAY=$(TZ=America/New_York date +%F)
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "go=1" >> $GITHUB_OUTPUT
+          elif [ "$H" -ge 3 ] && ! grep -q "\"service_date\": \"$TODAY\"" pars.json; then echo "go=1" >> $GITHUB_OUTPUT
+          else echo "Skipped: before 3 am, or today is already done"; fi
       - uses: actions/setup-python@v5
         if: steps.gate.outputs.go == '1'
         with: { python-version: "3.12" }
