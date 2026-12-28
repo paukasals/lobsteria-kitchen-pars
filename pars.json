@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T09:14-05:00",
- "service_date": "2026-12-27",
+ "generated": "2026-12-28T12:29-05:00",
+ "service_date": "2026-12-28",
  "counted_at": null,
  "tonight": [
   {
@@ -9,8 +9,8 @@
    "es": "Langosta limpia",
    "unit": "g",
    "kind": "batch",
-   "forecast": 237,
-   "par": 290
+   "forecast": 99,
+   "par": 120
   },
   {
    "id": "prawns_oz",
@@ -18,35 +18,8 @@
    "es": "Gambas descongeladas",
    "unit": "g",
    "kind": "thaw",
-   "forecast": 21,
+   "forecast": 0,
    "par": 180
-  },
-  {
-   "id": "corvina_oz",
-   "en": "Corvina (thaw to order, 10 min running water)",
-   "es": "Corvina (descongelar al pedido, 10 min agua corriente)",
-   "unit": "g",
-   "kind": "frozen",
-   "forecast": 41,
-   "par": 60
-  },
-  {
-   "id": "short_rib",
-   "en": "Short rib portions (frozen)",
-   "es": "Porciones de short rib (congeladas)",
-   "unit": "",
-   "kind": "frozen",
-   "forecast": 0.4,
-   "par": 1
-  },
-  {
-   "id": "truffle_cups_classic",
-   "en": "Truffle butter cups, Classic (frozen)",
-   "es": "Vasitos de mantequilla de trufa, Classic",
-   "unit": "",
-   "kind": "frozen",
-   "forecast": 0.4,
-   "par": 1
   },
   {
    "id": "buns",
@@ -54,7 +27,7 @@
    "es": "Panes brioche",
    "unit": "",
    "kind": "prep",
-   "forecast": 2.4,
+   "forecast": 0.9,
    "par": 4
   },
   {
@@ -63,7 +36,7 @@
    "es": "Vasitos de pescado (ceviche)",
    "unit": "cups",
    "kind": "prep",
-   "forecast": 0.4,
+   "forecast": 0.0,
    "par": 1
   },
   {
@@ -72,7 +45,7 @@
    "es": "Base de leche (60 g por ceviche)",
    "unit": "portions",
    "kind": "prep",
-   "forecast": 0.4,
+   "forecast": 0.0,
    "par": 2
   },
   {
@@ -81,7 +54,7 @@
    "es": "Porciones de crème fraîche",
    "unit": "",
    "kind": "prep",
-   "forecast": 0.3,
+   "forecast": 0.0,
    "par": 1
   },
   {
@@ -90,7 +63,7 @@
    "es": "Limonada (vasos listos)",
    "unit": "cups",
    "kind": "prep",
-   "forecast": 0.2,
+   "forecast": 0.0,
    "par": 1
   },
   {
@@ -99,7 +72,7 @@
    "es": "Limonada de coco (lista)",
    "unit": "cups",
    "kind": "prep",
-   "forecast": 0.3,
+   "forecast": 0.0,
    "par": 1
   },
   {
@@ -108,7 +81,7 @@
    "es": "Limonada de fresa (lista)",
    "unit": "cups",
    "kind": "prep",
-   "forecast": 0.1,
+   "forecast": 0.0,
    "par": 1
   },
   {
@@ -126,7 +99,7 @@
    "es": "Burrata",
    "unit": "",
    "kind": "fresh_simple",
-   "forecast": 0.1,
+   "forecast": 0.0,
    "par": 1
   },
   {
@@ -135,7 +108,7 @@
    "es": "Vasos de ensalada",
    "unit": "cups",
    "kind": "prep",
-   "forecast": 0.8,
+   "forecast": 0.2,
    "par": 2
   },
   {
@@ -144,7 +117,7 @@
    "es": "Chips de plátano (porciones)",
    "unit": "",
    "kind": "prep",
-   "forecast": 0.5,
+   "forecast": 0.3,
    "par": 2
   },
   {
@@ -153,8 +126,8 @@
    "es": "Mayo Old Bay (vasitos 2 oz)",
    "unit": "cups",
    "kind": "prep",
-   "forecast": 0.9,
-   "par": 2
+   "forecast": 0.6,
+   "par": 1
   },
   {
    "id": "sauce_habanero",
@@ -162,55 +135,46 @@
    "es": "Mayo de habanero (vasitos 2 oz)",
    "unit": "cups",
    "kind": "prep",
-   "forecast": 0.6,
-   "par": 1
-  },
-  {
-   "id": "sauce_tartar",
-   "en": "Tartar (2 oz cups)",
-   "es": "Tártara (vasitos 2 oz)",
-   "unit": "cups",
-   "kind": "prep",
-   "forecast": 0.1,
+   "forecast": 0.3,
    "par": 1
   }
  ],
  "week": {
   "lobster_oz": [
-   8.4,
    3.5,
    5.3,
    5.9,
    5.7,
    2.2,
-   5.5
+   5.5,
+   7.6
   ],
   "prawns_oz": [
-   0.8,
    0.0,
    0.6,
    0.0,
    0.0,
    0.0,
-   0.0
+   0.0,
+   0.4
   ],
   "corvina_oz": [
-   1.5,
    0.0,
    0.6,
    0.0,
    0.0,
    0.0,
-   0.0
+   0.0,
+   0.9
   ],
   "short_rib": [
-   0.4,
    0.0,
    0.2,
    0.1,
    0.0,
    0.1,
-   0.0
+   0.0,
+   0.3
   ],
   "octopus_legs": [
    0.0,
@@ -222,13 +186,13 @@
    0.0
   ],
   "truffle_cups_classic": [
-   0.4,
    0.0,
    0.0,
    0.0,
    0.1,
    0.0,
-   0.0
+   0.0,
+   0.8
   ],
   "truffle_cups_large": [
    0.0,
@@ -240,75 +204,75 @@
    0.0
   ],
   "fried_oysters": [
-   2.0,
    0.0,
    0.0,
    0.0,
    0.0,
    3.2,
-   0.0
+   0.0,
+   1.5
   ],
   "buns": [
-   2.4,
    0.9,
    1.4,
    1.6,
    1.4,
    0.7,
-   1.3
+   1.3,
+   2.2
   ],
   "fish_cups": [
-   0.4,
    0.0,
    0.2,
    0.0,
    0.0,
    0.0,
-   0.0
+   0.0,
+   0.2
   ],
   "leche": [
-   0.4,
    0.0,
    0.2,
    0.0,
    0.0,
    0.0,
-   0.0
+   0.0,
+   0.2
   ],
   "creme_fraiche": [
-   0.3,
    0.0,
    0.0,
    0.0,
    0.0,
    0.3,
-   0.0
+   0.0,
+   0.1
   ],
   "lemonade": [
-   0.2,
    0.0,
    0.3,
    0.0,
    0.1,
    0.1,
-   0.3
+   0.3,
+   0.1
   ],
   "coco_lemonade": [
-   0.3,
    0.0,
    0.0,
    0.0,
    0.0,
    0.0,
-   0.0
+   0.0,
+   0.2
   ],
   "strawberry_lemonade": [
-   0.1,
    0.0,
    0.0,
    0.0,
    0.0,
    0.1,
+   0.0,
    0.0
   ],
   "passion_juice": [
@@ -321,70 +285,70 @@
    0.0
   ],
   "burrata": [
-   0.1,
    0.0,
    0.0,
    0.4,
    0.0,
    0.0,
+   0.0,
    0.0
   ],
   "salad_cups": [
-   0.8,
    0.2,
    0.1,
    1.0,
    0.3,
    0.2,
-   0.3
+   0.3,
+   1.0
   ],
   "plantain": [
-   0.5,
    0.3,
    0.5,
    0.0,
    0.0,
    0.1,
-   0.4
+   0.4,
+   0.6
   ],
   "fries": [
-   1.4,
    0.6,
    0.8,
    0.7,
    1.2,
    1.1,
-   0.7
+   0.7,
+   0.9
   ],
   "sauce_old_bay": [
-   0.9,
    0.6,
    0.2,
    0.3,
    1.1,
    0.6,
-   0.6
+   0.6,
+   0.8
   ],
   "sauce_habanero": [
-   0.6,
    0.3,
    0.1,
    0.5,
    0.2,
    0.2,
-   0.1
+   0.1,
+   0.7
   ],
   "sauce_tartar": [
-   0.1,
    0.0,
    0.2,
    0.0,
    0.1,
    0.1,
-   0.3
+   0.3,
+   0.1
   ],
   "caviar_g": [
-   1.2,
+   0.0,
    0.0,
    0.0,
    0.0,
@@ -441,8 +405,8 @@
  },
  "alerts": [
   {
-   "en": "Last night 1 sale(s) were rung as Custom Amount: ring the real menu item so the pars stay right.",
-   "es": "Anoche 1 venta(s) se cobraron como Custom Amount: marcar el producto real para que los pars sean correctos."
+   "en": "Last night 2 sale(s) were rung as Custom Amount: ring the real menu item so the pars stay right.",
+   "es": "Anoche 2 venta(s) se cobraron como Custom Amount: marcar el producto real para que los pars sean correctos."
   },
   {
    "en": "No staff count received: pars shown, but no 'to do' amounts.",
