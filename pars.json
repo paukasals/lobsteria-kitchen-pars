@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T10:37-05:00",
- "service_date": "2026-12-29",
+ "generated": "2026-12-30T09:53-05:00",
+ "service_date": "2026-12-30",
  "counted_at": null,
  "tonight": [
   {
@@ -9,8 +9,8 @@
    "es": "Langosta limpia",
    "unit": "g",
    "kind": "batch",
-   "forecast": 150,
-   "par": 180
+   "forecast": 166,
+   "par": 200
   },
   {
    "id": "prawns_oz",
@@ -18,17 +18,8 @@
    "es": "Gambas descongeladas",
    "unit": "g",
    "kind": "thaw",
-   "forecast": 17,
+   "forecast": 0,
    "par": 180
-  },
-  {
-   "id": "corvina_oz",
-   "en": "Corvina (thaw to order, 10 min running water)",
-   "es": "Corvina (descongelar al pedido, 10 min agua corriente)",
-   "unit": "g",
-   "kind": "frozen",
-   "forecast": 17,
-   "par": 30
   },
   {
    "id": "short_rib",
@@ -36,7 +27,7 @@
    "es": "Porciones de short rib (congeladas)",
    "unit": "",
    "kind": "frozen",
-   "forecast": 0.2,
+   "forecast": 0.1,
    "par": 1
   },
   {
@@ -45,7 +36,7 @@
    "es": "Panes brioche",
    "unit": "",
    "kind": "prep",
-   "forecast": 1.4,
+   "forecast": 1.6,
    "par": 4
   },
   {
@@ -54,7 +45,7 @@
    "es": "Vasitos de pescado (ceviche)",
    "unit": "cups",
    "kind": "prep",
-   "forecast": 0.2,
+   "forecast": 0.0,
    "par": 1
   },
   {
@@ -63,7 +54,7 @@
    "es": "Base de leche (60 g por ceviche)",
    "unit": "portions",
    "kind": "prep",
-   "forecast": 0.2,
+   "forecast": 0.0,
    "par": 2
   },
   {
@@ -81,7 +72,7 @@
    "es": "Limonada (vasos listos)",
    "unit": "cups",
    "kind": "prep",
-   "forecast": 0.3,
+   "forecast": 0.0,
    "par": 1
   },
   {
@@ -117,7 +108,7 @@
    "es": "Burrata",
    "unit": "",
    "kind": "fresh_simple",
-   "forecast": 0.0,
+   "forecast": 0.4,
    "par": 1
   },
   {
@@ -126,7 +117,7 @@
    "es": "Vasos de ensalada",
    "unit": "cups",
    "kind": "prep",
-   "forecast": 0.1,
+   "forecast": 1.0,
    "par": 2
   },
   {
@@ -135,7 +126,7 @@
    "es": "Chips de plátano (porciones)",
    "unit": "",
    "kind": "prep",
-   "forecast": 0.5,
+   "forecast": 0.0,
    "par": 2
   },
   {
@@ -144,7 +135,7 @@
    "es": "Mayo Old Bay (vasitos 2 oz)",
    "unit": "cups",
    "kind": "prep",
-   "forecast": 0.2,
+   "forecast": 0.3,
    "par": 1
   },
   {
@@ -153,55 +144,46 @@
    "es": "Mayo de habanero (vasitos 2 oz)",
    "unit": "cups",
    "kind": "prep",
-   "forecast": 0.1,
-   "par": 1
-  },
-  {
-   "id": "sauce_tartar",
-   "en": "Tartar (2 oz cups)",
-   "es": "Tártara (vasitos 2 oz)",
-   "unit": "cups",
-   "kind": "prep",
-   "forecast": 0.2,
+   "forecast": 0.5,
    "par": 1
   }
  ],
  "week": {
   "lobster_oz": [
-   5.3,
    5.9,
    5.7,
    2.2,
    5.5,
    7.6,
-   10.7
+   10.7,
+   13.5
   ],
   "prawns_oz": [
-   0.6,
    0.0,
    0.0,
    0.0,
    0.0,
    0.4,
-   1.9
+   1.9,
+   0.6
   ],
   "corvina_oz": [
-   0.6,
    0.0,
    0.0,
    0.0,
    0.0,
    0.9,
-   1.9
+   1.9,
+   0.6
   ],
   "short_rib": [
-   0.2,
    0.1,
    0.0,
    0.1,
    0.0,
    0.3,
-   0.0
+   0.0,
+   0.2
   ],
   "octopus_legs": [
    0.0,
@@ -214,11 +196,11 @@
   ],
   "truffle_cups_classic": [
    0.0,
-   0.0,
    0.1,
    0.0,
    0.0,
    0.8,
+   0.0,
    0.0
   ],
   "truffle_cups_large": [
@@ -233,73 +215,73 @@
   "fried_oysters": [
    0.0,
    0.0,
-   0.0,
    3.2,
    0.0,
    1.5,
+   0.0,
    0.0
   ],
   "buns": [
-   1.4,
    1.6,
    1.4,
    0.7,
    1.3,
    2.2,
-   2.8
+   2.8,
+   3.6
   ],
   "fish_cups": [
-   0.2,
    0.0,
    0.0,
    0.0,
    0.0,
    0.2,
-   0.6
+   0.6,
+   0.2
   ],
   "leche": [
-   0.2,
    0.0,
    0.0,
    0.0,
    0.0,
    0.2,
-   0.6
+   0.6,
+   0.2
   ],
   "creme_fraiche": [
    0.0,
    0.0,
-   0.0,
    0.3,
    0.0,
    0.1,
+   0.0,
    0.0
   ],
   "lemonade": [
-   0.3,
    0.0,
    0.1,
    0.1,
    0.3,
    0.1,
-   0.0
+   0.0,
+   0.6
   ],
   "coco_lemonade": [
    0.0,
    0.0,
    0.0,
    0.0,
-   0.0,
    0.2,
-   0.3
+   0.3,
+   0.9
   ],
   "strawberry_lemonade": [
-   0.0,
    0.0,
    0.0,
    0.1,
    0.0,
    0.0,
+   0.3,
    0.3
   ],
   "passion_juice": [
@@ -312,67 +294,67 @@
    0.0
   ],
   "burrata": [
-   0.0,
    0.4,
    0.0,
    0.0,
    0.0,
    0.0,
-   0.0
+   0.0,
+   0.3
   ],
   "salad_cups": [
-   0.1,
    1.0,
    0.3,
    0.2,
    0.3,
    1.0,
+   1.0,
    1.0
   ],
   "plantain": [
-   0.5,
    0.0,
    0.0,
    0.1,
    0.4,
    0.6,
-   1.5
+   1.5,
+   2.0
   ],
   "fries": [
-   0.8,
    0.7,
    1.2,
    1.1,
    0.7,
    0.9,
-   0.3
+   0.3,
+   0.6
   ],
   "sauce_old_bay": [
-   0.2,
    0.3,
    1.1,
    0.6,
    0.6,
    0.8,
+   1.4,
    1.4
   ],
   "sauce_habanero": [
-   0.1,
    0.5,
    0.2,
    0.2,
    0.1,
    0.7,
-   0.2
+   0.2,
+   1.0
   ],
   "sauce_tartar": [
-   0.2,
    0.0,
    0.1,
    0.1,
    0.3,
    0.1,
-   0.3
+   0.3,
+   0.2
   ],
   "caviar_g": [
    0.0,
