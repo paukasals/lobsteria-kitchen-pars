@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T10:35-05:00",
- "service_date": "2027-01-01",
+ "generated": "2027-01-02T09:15-05:00",
+ "service_date": "2027-01-02",
  "counted_at": null,
  "tonight": [
   {
@@ -9,8 +9,8 @@
    "es": "Langosta limpia",
    "unit": "g",
    "kind": "batch",
-   "forecast": 62,
-   "par": 90
+   "forecast": 155,
+   "par": 200
   },
   {
    "id": "prawns_oz",
@@ -22,21 +22,12 @@
    "par": 180
   },
   {
-   "id": "short_rib",
-   "en": "Short rib portions (frozen)",
-   "es": "Porciones de short rib (congeladas)",
-   "unit": "",
-   "kind": "frozen",
-   "forecast": 0.1,
-   "par": 1
-  },
-  {
    "id": "buns",
    "en": "Brioche buns",
    "es": "Panes brioche",
    "unit": "",
    "kind": "prep",
-   "forecast": 0.7,
+   "forecast": 1.3,
    "par": 4
   },
   {
@@ -63,7 +54,7 @@
    "es": "Porciones de crème fraîche",
    "unit": "",
    "kind": "prep",
-   "forecast": 0.3,
+   "forecast": 0.0,
    "par": 1
   },
   {
@@ -72,7 +63,7 @@
    "es": "Limonada (vasos listos)",
    "unit": "cups",
    "kind": "prep",
-   "forecast": 0.1,
+   "forecast": 0.3,
    "par": 1
   },
   {
@@ -90,7 +81,7 @@
    "es": "Limonada de fresa (lista)",
    "unit": "cups",
    "kind": "prep",
-   "forecast": 0.1,
+   "forecast": 0.0,
    "par": 1
   },
   {
@@ -117,7 +108,7 @@
    "es": "Vasos de ensalada",
    "unit": "cups",
    "kind": "prep",
-   "forecast": 0.2,
+   "forecast": 0.3,
    "par": 2
   },
   {
@@ -126,7 +117,7 @@
    "es": "Chips de plátano (porciones)",
    "unit": "",
    "kind": "prep",
-   "forecast": 0.1,
+   "forecast": 0.4,
    "par": 2
   },
   {
@@ -144,7 +135,7 @@
    "es": "Mayo de habanero (vasitos 2 oz)",
    "unit": "cups",
    "kind": "prep",
-   "forecast": 0.2,
+   "forecast": 0.1,
    "par": 1
   },
   {
@@ -153,46 +144,46 @@
    "es": "Tártara (vasitos 2 oz)",
    "unit": "cups",
    "kind": "prep",
-   "forecast": 0.1,
+   "forecast": 0.3,
    "par": 1
   }
  ],
  "week": {
   "lobster_oz": [
-   2.2,
    5.5,
    7.6,
    10.7,
    13.5,
    14.0,
-   6.5
+   6.5,
+   22.0
   ],
   "prawns_oz": [
-   0.0,
    0.0,
    0.4,
    1.9,
    0.6,
    0.0,
-   0.0
+   0.0,
+   5.1
   ],
   "corvina_oz": [
-   0.0,
    0.0,
    0.9,
    1.9,
    0.6,
    0.0,
-   0.0
+   0.0,
+   3.1
   ],
   "short_rib": [
-   0.1,
    0.0,
    0.3,
    0.0,
    0.2,
    0.1,
-   0.0
+   0.0,
+   0.1
   ],
   "octopus_legs": [
    0.0,
@@ -205,12 +196,12 @@
   ],
   "truffle_cups_classic": [
    0.0,
-   0.0,
    0.8,
    0.0,
    0.0,
    0.0,
-   0.1
+   0.1,
+   1.0
   ],
   "truffle_cups_large": [
    0.0,
@@ -222,76 +213,76 @@
    0.0
   ],
   "fried_oysters": [
-   3.2,
    0.0,
    1.5,
    0.0,
    0.0,
    0.0,
-   0.0
+   0.0,
+   12.2
   ],
   "buns": [
-   0.7,
    1.3,
    2.2,
    2.8,
    3.6,
    3.7,
-   1.6
+   1.6,
+   6.2
   ],
   "fish_cups": [
    0.0,
-   0.0,
    0.2,
    0.6,
    0.2,
    0.0,
-   0.0
+   0.0,
+   1.0
   ],
   "leche": [
    0.0,
-   0.0,
    0.2,
    0.6,
    0.2,
    0.0,
-   0.0
+   0.0,
+   1.0
   ],
   "creme_fraiche": [
-   0.3,
    0.0,
    0.1,
    0.0,
    0.0,
    0.0,
-   0.0
+   0.0,
+   0.2
   ],
   "lemonade": [
-   0.1,
    0.3,
    0.1,
    0.0,
    0.6,
    0.4,
-   0.1
+   0.1,
+   0.8
   ],
   "coco_lemonade": [
-   0.0,
    0.0,
    0.2,
    0.3,
    0.9,
    0.0,
-   0.0
+   0.0,
+   1.0
   ],
   "strawberry_lemonade": [
-   0.1,
    0.0,
    0.0,
    0.3,
    0.3,
    0.0,
-   0.0
+   0.0,
+   0.8
   ],
   "passion_juice": [
    0.0,
@@ -306,64 +297,64 @@
    0.0,
    0.0,
    0.0,
-   0.0,
    0.3,
    0.6,
+   0.0,
    0.0
   ],
   "salad_cups": [
-   0.2,
    0.3,
    1.0,
    1.0,
    1.0,
    1.0,
-   0.4
+   0.4,
+   0.8
   ],
   "plantain": [
-   0.1,
    0.4,
    0.6,
    1.5,
    2.0,
    0.4,
-   0.0
+   0.0,
+   2.1
   ],
   "fries": [
-   1.1,
    0.7,
    0.9,
    0.3,
    0.6,
    2.8,
-   1.3
+   1.3,
+   4.8
   ],
   "sauce_old_bay": [
-   0.6,
    0.6,
    0.8,
    1.4,
    1.4,
    1.8,
-   1.4
+   1.4,
+   4.6
   ],
   "sauce_habanero": [
-   0.2,
    0.1,
    0.7,
    0.2,
    1.0,
    0.7,
-   0.1
+   0.1,
+   0.4
   ],
   "sauce_tartar": [
-   0.1,
    0.3,
    0.1,
    0.3,
    0.2,
    0.4,
-   0.1
+   0.1,
+   0.4
   ],
   "caviar_g": [
    0.0,
@@ -376,17 +367,17 @@
   ]
  },
  "buy": {
-  "trip": "2027-01-01",
-  "covers_until": "2027-01-04",
+  "trip": "2027-01-04",
+  "covers_until": "2027-01-08",
   "items": [
    {
     "id": "lobster_oz",
     "en": "Lobster claw & arm in shell, SeaMazz (frozen)",
     "es": "Langosta pinza y brazo con cáscara, SeaMazz (congelada)",
-    "qty": 3,
+    "qty": 7,
     "unit_en": "2 lb bag",
     "unit_es": "bolsa de 2 lb",
-    "need": 29.9,
+    "need": 76.8,
     "stock_counted": false
    },
    {
@@ -396,7 +387,7 @@
     "qty": 1,
     "unit_en": "4 lb box",
     "unit_es": "caja de 4 lb",
-    "need": 2.6,
+    "need": 8.7,
     "stock_counted": false
    },
    {
@@ -406,7 +397,17 @@
     "qty": 1,
     "unit_en": "fillet",
     "unit_es": "filete",
-    "need": 3.2,
+    "need": 6.3,
+    "stock_counted": false
+   },
+   {
+    "id": "burrata",
+    "en": "Burrata",
+    "es": "Burrata",
+    "qty": 2,
+    "unit_en": "",
+    "unit_es": "",
+    "need": 1.1,
     "stock_counted": false
    }
   ]
@@ -425,17 +426,17 @@
    "qty": 1,
    "unit_en": "portion",
    "unit_es": "porción",
-   "need": 0.5,
+   "need": 0.4,
    "stock_counted": false
   },
   {
    "id": "truffle_cups_classic",
    "en": "Truffle butter cups, Classic (frozen)",
    "es": "Vasitos de mantequilla de trufa, Classic",
-   "qty": 1,
+   "qty": 2,
    "unit_en": "cup",
    "unit_es": "vasito",
-   "need": 0.9,
+   "need": 1.4,
    "stock_counted": false
   }
  ],
